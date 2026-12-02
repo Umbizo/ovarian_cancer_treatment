@@ -67,16 +67,31 @@ cindex = concordance_index_censored(
 )[0]
 print("Test C-index:", cindex) #0.5 = random, 1.0 = perfect
 
-#Deriving Feature importance using permutation
-#Mapping each transformed column (one hot encoded) back to its original feature
+"""
+Feature importance:
+You want to know which of your original columns (age, tumor size, grade, etc) the model relies on most. 
+The way to find out: scramble one column, see how much worse the model gets, and repeat for every column. 
+A big drop means the model needed that column.
+"""
+
+#This does the scrambling. For each column in X_test:
+#-Shuffle that column's values randomly across patients, which breaks its link to survival
+#-Score the model again (using the C-index)
+#-Importance = original score minus shuffled score
 perm = permutation_importance(
     model, X_test, y_test_surv, n_repeats=10, random_state=42, n_jobs=-1
 )
-imp = pd.Series(perm.importances_mean, index=X_test.columns)
-grouped = imp.sort_values(ascending=False)
+#Because I pass the model, it shuffled the original columns (not the encoded ones)
 
-#Although the sums of the weights is already arond 1, doing this guarantees it.
-weights = grouped / grouped.sum()
+#perm.importances_mean is just a list of numbers, the average drop per column
+#This line attaches the column names to them so you can tell which number belongs to which feature
+imp = pd.Series(perm.importances_mean, index=X_test.columns)
+#Sorts from most important to least
+sorted = imp.sort_values(ascending=False)
+
+#Turns the raw values into weights that add up to 1 (100%)
+#For example, if one feature has 0.03 and the total is 0.10, its weight is 0.30 (30%)
+weights = sorted / sorted.sum()
 
 #Dataframe conversion
 weights_df = pd.DataFrame({
