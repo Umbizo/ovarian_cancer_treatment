@@ -89,6 +89,9 @@ imp = pd.Series(perm.importances_mean, index=X_test.columns)
 #Sorts from most important to least
 sorted = imp.sort_values(ascending=False)
 
+#Negative values created from these are noise, and so we make them 0
+sorted = sorted.clip(lower=0)
+
 #Turns the raw values into weights that add up to 1 (100%)
 #For example, if one feature has 0.03 and the total is 0.10, its weight is 0.30 (30%)
 weights = sorted / sorted.sum()
