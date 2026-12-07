@@ -106,3 +106,39 @@ print(weights_df)
 #Reloading the model and refitting it
 #loaded = joblib.load("rf_breast_cancer_os.joblib")
 #loaded.predict_proba(new_df)[:, 1]   # new_df needs the same columns as X
+
+
+"""
+Current output:
+
+CV AUC: 0.7553753928968023
+Test AUC: 0.7922234134351385
+              precision    recall  f1-score   support
+
+           0       0.67      0.68      0.68       167
+           1       0.77      0.76      0.76       229
+
+    accuracy                           0.73       396
+   macro avg       0.72      0.72      0.72       396
+weighted avg       0.73      0.73      0.73       396
+
+                                  weight  percent
+Age at Diagnosis                0.346543    34.65
+Tumor Size                      0.116251    11.63
+Cohort                          0.114092    11.41
+Lymph nodes examined positive   0.075217     7.52
+Pam50 + Claudin-low subtype     0.065760     6.58
+Type of Breast Surgery          0.051503     5.15
+Mutation Count                  0.049567     4.96
+ICD10                           0.029601     2.96
+Cellularity                     0.027062     2.71
+Hormone Therapy                 0.022199     2.22
+PR Status                       0.021099     2.11
+Neoplasm Histologic Grade       0.019912     1.99
+Radio Therapy                   0.015345     1.53
+ER Status                       0.012355     1.24
+Chemotherapy                    0.010012     1.00
+Tumor Other Histologic Subtype  0.009283     0.93
+Cancer Type Detailed            0.007180     0.72
+HER2 Status                     0.007017     0.70
+"""
