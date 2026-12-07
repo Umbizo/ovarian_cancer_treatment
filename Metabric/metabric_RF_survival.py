@@ -108,3 +108,29 @@ print(weights_df)
 
 #Exporting model
 #joblib.dump(model, "rsf_breast_cancer_os.joblib")
+
+
+"""
+Current output:
+
+Test C-index: 0.6947027305702344
+                                  weight  percent
+Age at Diagnosis                0.329585    32.96
+Lymph nodes examined positive   0.248719    24.87
+Tumor Size                      0.140114    14.01
+Pam50 + Claudin-low subtype     0.061389     6.14
+ICD10                           0.038697     3.87
+PR Status                       0.035791     3.58
+HER2 Status                     0.030478     3.05
+Cohort                          0.026630     2.66
+Type of Breast Surgery          0.024145     2.41
+Hormone Therapy                 0.015206     1.52
+Chemotherapy                    0.014274     1.43
+Neoplasm Histologic Grade       0.012744     1.27
+Mutation Count                  0.010670     1.07
+ER Status                       0.008141     0.81
+Cellularity                     0.001786     0.18
+Cancer Type Detailed            0.001630     0.16
+Tumor Other Histologic Subtype  0.000000     0.00
+Radio Therapy                   0.000000     0.00
+"""
