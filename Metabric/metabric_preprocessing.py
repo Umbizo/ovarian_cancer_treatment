@@ -49,7 +49,8 @@ y_relapse = X[["Relapse Free Status", "Relapse Free Status (Months)"]]
 X = X.drop(columns=["Relapse Free Status", "Relapse Free Status (Months)"])
 
 #More columns removed due to redundancy or because they're classifiers:
-X = X.drop(columns=["Inferred Menopausal State", "Nottingham prognostic index", "Sex", "Integrative Cluster", "Primary Tumor Laterality"])
+X = X.drop(columns=["Inferred Menopausal State", "Nottingham prognostic index", "Sex", "Integrative Cluster", "Primary Tumor Laterality",
+                    "Tumor Other Histologic Subtype"])
 X = X.drop(columns=["Patient ID", "Cancer Type", "Oncotree Code"], errors="ignore")
 
 #X table completed.
