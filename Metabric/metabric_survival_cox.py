@@ -91,50 +91,42 @@ print(hr)
 """
 Current output:
 
-Test C-index: 0.659590138277697
+Test C-index: 0.6591666513229364
                                                         coef  hazard_ratio
-cat__Tumor Other Histologic Subtype_Metaplastic     0.826005      2.284175
-cat__Cancer Type Detailed_Metaplastic Breast Ca...  0.826005      2.284175
-cat__Type of Breast Surgery_Missing                 0.776716      2.174321
-cat__ICD10_C50.919                                  0.630110      1.877817
-cat__Tumor Other Histologic Subtype_Other          -0.617706      0.539180
-num__Age at Diagnosis                               0.565752      1.760771
-cat__Tumor Other Histologic Subtype_Tubular/ cr... -0.548994      0.577530
-cat__Chemotherapy_Yes                               0.441669      1.555300
-cat__Tumor Other Histologic Subtype_Missing        -0.400837      0.669759
-cat__Tumor Other Histologic Subtype_Medullary      -0.342726      0.709832
-cat__ER Status_Positive                            -0.287581      0.750076
-cat__Cancer Type Detailed_Breast Angiosarcoma      -0.283614      0.753057
-cat__Pam50 + Claudin-low subtype_Normal             0.272261      1.312930
-cat__Pam50 + Claudin-low subtype_claudin-low       -0.263055      0.768700
-cat__HER2 Status_Positive                           0.224491      1.251685
-cat__Pam50 + Claudin-low subtype_LumB               0.203263      1.225395
-num__Lymph nodes examined positive                  0.178188      1.195050
-cat__Type of Breast Surgery_Mastectomy              0.177956      1.194773
-cat__Cellularity_Low                                0.156524      1.169439
-num__missingindicator_Mutation Count               -0.119846      0.887057
-cat__Cancer Type Detailed_Invasive Breast Carci... -0.117223      0.889387
-num__missingindicator_Lymph nodes examined posi...  0.114487      1.121298
-num__Tumor Size                                     0.114363      1.121159
-cat__Radio Therapy_Yes                             -0.108600      0.897090
-num__Neoplasm Histologic Grade                      0.101295      1.106603
-cat__Cancer Type Detailed_Breast Invasive Ducta...  0.094352      1.098946
-cat__Cancer Type Detailed_Breast Invasive Lobul...  0.083036      1.086580
-cat__Tumor Other Histologic Subtype_Lobular         0.083036      1.086580
-cat__Cellularity_Missing                            0.075735      1.078677
-cat__Pam50 + Claudin-low subtype_Her2               0.074257      1.077084
-cat__Pam50 + Claudin-low subtype_NC                 0.068497      1.070898
-cat__Tumor Other Histologic Subtype_Mixed           0.066441      1.068698
-cat__Cancer Type Detailed_Breast Mixed Ductal a...  0.066441      1.068698
-num__missingindicator_Tumor Size                   -0.065511      0.936588
-cat__Cancer Type Detailed_Breast Invasive Mixed... -0.051290      0.950003
-cat__Tumor Other Histologic Subtype_Mucinous       -0.051290      0.950003
-cat__ICD10_C50.912                                  0.046918      1.048036
-num__Cohort                                         0.040545      1.041378
-num__missingindicator_Neoplasm Histologic Grade    -0.038159      0.962560
-cat__Cellularity_Moderate                           0.033561      1.034131
-cat__PR Status_Positive                            -0.029078      0.971341
-num__Mutation Count                                -0.016001      0.984126
-cat__Hormone Therapy_Yes                            0.010776      1.010834
-cat__Pam50 + Claudin-low subtype_LumA              -0.008276      0.991758
+cat__Cancer Type Detailed_Metaplastic Breast Ca...  2.131514      8.427620
+cat__Type of Breast Surgery_Missing                 0.792515      2.208944
+cat__Cancer Type Detailed_Breast Invasive Lobul...  0.698363      2.010460
+cat__Cancer Type Detailed_Breast Mixed Ductal a...  0.665767      1.945982
+cat__ICD10_C50.919                                  0.624577      1.867456
+cat__Cancer Type Detailed_Breast Invasive Ducta...  0.617501      1.854289
+num__Age at Diagnosis                               0.567626      1.764075
+cat__Chemotherapy_Yes                               0.442802      1.557063
+cat__Cancer Type Detailed_Breast Invasive Mixed...  0.428440      1.534861
+cat__Pam50 + Claudin-low subtype_claudin-low       -0.283947      0.752807
+cat__ER Status_Positive                            -0.281611      0.754567
+cat__Pam50 + Claudin-low subtype_Normal             0.270478      1.310591
+cat__Cancer Type Detailed_Breast Angiosarcoma      -0.252690      0.776709
+cat__HER2 Status_Positive                           0.223986      1.251053
+cat__Pam50 + Claudin-low subtype_LumB               0.201937      1.223771
+cat__Type of Breast Surgery_Mastectomy              0.180927      1.198327
+num__Lymph nodes examined positive                  0.178981      1.195998
+cat__Cellularity_Low                                0.159578      1.173016
+num__missingindicator_Mutation Count               -0.117237      0.889375
+num__Tumor Size                                     0.116009      1.123006
+num__missingindicator_Lymph nodes examined posi...  0.114299      1.121088
+cat__Radio Therapy_Yes                             -0.110987      0.894950
+num__Neoplasm Histologic Grade                      0.106146      1.111984
+cat__Cellularity_Missing                            0.091247      1.095540
+cat__Pam50 + Claudin-low subtype_Her2               0.069704      1.072191
+cat__Pam50 + Claudin-low subtype_NC                 0.069371      1.071834
+num__missingindicator_Tumor Size                   -0.068197      0.934076
+cat__ICD10_C50.912                                  0.043717      1.044687
+num__Cohort                                         0.040791      1.041635
+cat__Cellularity_Moderate                           0.038065      1.038798
+num__missingindicator_Neoplasm Histologic Grade    -0.037682      0.963019
+cat__PR Status_Positive                            -0.025730      0.974598
+cat__Pam50 + Claudin-low subtype_LumA              -0.014449      0.985655
+cat__Hormone Therapy_Yes                            0.013625      1.013718
+num__Mutation Count                                -0.013054      0.987031
+cat__Cancer Type Detailed_Invasive Breast Carci...  0.010995      1.011055
 """
