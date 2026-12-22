@@ -26,8 +26,8 @@ from sksurv.metrics import concordance_index_censored
 from sksurv.util import Surv
 from lifelines import CoxPHFitter
 
-X_cox = pd.read_csv(r'C:\Users\Ramzi Work\Documents\vscodeTest\METABRIC BC\X.csv')
-y_df = pd.read_csv(r'C:\Users\Ramzi Work\Documents\vscodeTest\METABRIC BC\y_mortality.csv')
+X_cox = pd.read_csv('X.csv')
+y_df = pd.read_csv('y_mortality.csv')
 
 #This ensures that patients who are living aren't considered as "living forever" for risk prediction
 y_surv = Surv.from_arrays(event=(y_df["Overall Survival Status"] == "Deceased"),
