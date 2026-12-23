@@ -1,3 +1,7 @@
+"""
+Correlation Matrix to verify redundant variables. Entirely vibecoded.
+"""
+
 import numpy as np, pandas as pd, scipy.stats as ss
 import seaborn as sns, matplotlib.pyplot as plt
 
